@@ -1,0 +1,136 @@
+{
+  "platforms": [
+    {
+      "id": "fox-sports",
+      "name": "FOX Sports",
+      "url": "https://www.foxsports.com/soccer/fifa-world-cup",
+      "region": "美国",
+      "language": "英语",
+      "quality": "4K HDR",
+      "price": "需订阅/部分免费",
+      "desc": "FIFA 2026世界杯北美地区官方英语转播方，提供高清直播及精彩集锦。",
+      "tags": ["官方转播", "英语", "4K", "美国"]
+    },
+    {
+      "id": "telemundo",
+      "name": "Telemundo Deportes",
+      "url": "https://www.telemundodeportes.com/futbol/copa-mundial",
+      "region": "美国",
+      "language": "西班牙语",
+      "quality": "1080p",
+      "price": "需订阅Peacock",
+      "desc": "美国地区西班牙语官方转播方，覆盖全部64场比赛。",
+      "tags": ["官方转播", "西班牙语", "美国"]
+    },
+    {
+      "id": "bbc-sport",
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/world-cup",
+      "region": "英国",
+      "language": "英语",
+      "quality": "1080p",
+      "price": "需英国IP",
+      "desc": "英国官方免费转播，BBC iPlayer提供全部比赛直播回放。",
+      "tags": ["官方转播", "免费", "英国", "英语"]
+    },
+    {
+      "id": "itvx",
+      "name": "ITVX",
+      "url": "https://www.itv.com/watch/categories/sport",
+      "region": "英国",
+      "language": "英语",
+      "quality": "1080p",
+      "price": "需英国IP",
+      "desc": "英国ITV免费转播渠道，与BBC平分本届世界杯英国转播权。",
+      "tags": ["官方转播", "免费", "英国", "英语"]
+    },
+    {
+      "id": "tsn",
+      "name": "TSN",
+      "url": "https://www.tsn.ca/soccer/fifa-world-cup",
+      "region": "加拿大",
+      "language": "英语",
+      "quality": "1080p",
+      "price": "需订阅",
+      "desc": "加拿大官方英语转播商，提供完整赛事直播。",
+      "tags": ["官方转播", "加拿大", "英语"]
+    },
+    {
+      "id": "tv-azteca",
+      "name": "TV Azteca",
+      "url": "https://www.tvazteca.com/aztecadeportes",
+      "region": "墨西哥",
+      "language": "西班牙语",
+      "quality": "1080p",
+      "price": "免费",
+      "desc": "墨西哥免费转播渠道，本届东道主之一的官方电视转播。",
+      "tags": ["官方转播", "免费", "墨西哥", "西班牙语"]
+    },
+    {
+      "id": "sbs-australia",
+      "name": "SBS On Demand",
+      "url": "https://www.sbs.com.au/ondemand/sport/football",
+      "region": "澳大利亚",
+      "language": "英语",
+      "quality": "1080p",
+      "price": "免费",
+      "desc": "澳大利亚SBS免费转播全部64场比赛。",
+      "tags": ["官方转播", "免费", "澳大利亚", "英语"]
+    },
+    {
+      "id": "abemain",
+      "name": "ABEMA",
+      "url": "https://abema.tv/",
+      "region": "日本",
+      "language": "日语",
+      "quality": "1080p",
+      "price": "免费",
+      "desc": "日本ABEMA曾免费转播2022卡塔尔世界杯，本届预计延续。",
+      "tags": ["官方转播", "免费", "日本", "日语"]
+    },
+    {
+      "id": "sooner-sports",
+      "name": "SPOTV NOW",
+      "url": "https://www.spotvnow.co.kr/",
+      "region": "韩国",
+      "language": "韩语",
+      "quality": "1080p",
+      "price": "需订阅",
+      "desc": "韩国主要体育流媒体平台，覆盖国际足球赛事。",
+      "tags": ["官方转播", "韩国", "韩语"]
+    },
+    {
+      "id": "fifaplus",
+      "name": "FIFA+",
+      "url": "https://www.fifa.com/fifaplus/",
+      "region": "全球",
+      "language": "多语言",
+      "quality": "1080p",
+      "price": "免费",
+      "desc": "FIFA官方流媒体，提供赛事集锦、纪录片，部分地区可能开放直播。",
+      "tags": ["官方", "免费", "集锦"]
+    },
+    {
+      "id": "migu",
+      "name": "咪咕视频",
+      "url": "https://www.migu.cn/",
+      "region": "中国大陆",
+      "language": "中文",
+      "quality": "待定",
+      "price": "待定",
+      "desc": "央视未获转播权后，咪咕、抖音等是否分销转播权尚待官方公告，请以官方信息为准。",
+      "tags": ["待定", "中国大陆", "中文"]
+    },
+    {
+      "id": "douyin",
+      "name": "抖音/今日头条",
+      "url": "https://www.douyin.com/",
+      "region": "中国大陆",
+      "language": "中文",
+      "quality": "待定",
+      "price": "待定",
+      "desc": "2022世界杯时为分销转播商，本届是否参与待官方公告。",
+      "tags": ["待定", "中国大陆", "中文"]
+    }
+  ]
+}
