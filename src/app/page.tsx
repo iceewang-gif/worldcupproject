@@ -26,14 +26,13 @@ export default function Home() {
     <div className="max-w-7xl mx-auto px-4 sm:px-6 py-12">
       <section className="text-center py-12 sm:py-16">
         <div className="inline-block px-4 py-1.5 mb-6 rounded-full bg-yellow-500/10 border border-yellow-500/30 text-yellow-300 text-sm">
-          ⚡ 2026年6月11日 · 美加墨世界杯开赛
+          ⚡ 2026 年 6 月 11 日 · 2026 世界杯开赛
         </div>
         <h1 className="text-4xl sm:text-6xl font-bold mb-6 bg-gradient-to-r from-yellow-300 via-yellow-100 to-yellow-300 bg-clip-text text-transparent">
-          全球球迷的世界杯观赛入口
+          面向球迷的非官方观赛信息整理
         </h1>
         <p className="text-base sm:text-lg text-gray-300 max-w-2xl mx-auto mb-10">
-          央视未获本届转播权，我们为你聚合全网合法转播平台、实时比分与完整赛程，
-          让你不错过每一场精彩对决。
+          央视未获本届转播权。本站整理公开可查的合法转播平台、赛程与比分信息，仅供球迷个人参考。
         </p>
         <div className="flex flex-wrap items-center justify-center gap-4">
           <Link
@@ -53,8 +52,8 @@ export default function Home() {
 
       <section className="grid grid-cols-1 sm:grid-cols-3 gap-3 sm:gap-4 mb-12">
         {[
-          { icon: "📺", title: "观赛入口", desc: "聚合各大平台", href: "/links" },
-          { icon: "📅", title: "完整赛程", desc: "104场全收录", href: "/schedule" },
+          { icon: "📺", title: "观赛平台", desc: "整理公开转播渠道", href: "/links" },
+          { icon: "📅", title: "赛程参考", desc: "104 场比赛信息", href: "/schedule" },
           { icon: "⚡", title: "实时比分", desc: "即时跟踪", href: "/live" },
         ].map((item) => (
           <Link

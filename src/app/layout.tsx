@@ -15,10 +15,10 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "2026世界杯观赛导航 | 全网观赛入口聚合",
+  title: "2026 足球观赛指南 | 2026 Football Viewing Guide",
   description:
-    "2026年美加墨世界杯观赛导航站，汇总各大合法转播平台、实时比分、完整赛程及球迷社区。",
-  keywords: ["2026世界杯", "世界杯直播", "观赛入口", "美加墨世界杯", "足球比分"],
+    "个人学习用、非官方球迷项目。整理 2026 年北美足球赛事的公开观赛信息、赛程与比分查询，仅供参考。",
+  keywords: ["2026 足球", "足球赛程", "足球比分", "观赛指南"],
 };
 
 export default function RootLayout({

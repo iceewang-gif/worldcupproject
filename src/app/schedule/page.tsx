@@ -46,7 +46,7 @@ export default function SchedulePage() {
     <div className="max-w-7xl mx-auto px-4 sm:px-6 py-10">
       <header className="mb-8">
         <h1 className="text-3xl sm:text-4xl font-bold text-yellow-200 mb-3">
-          📅 2026世界杯完整赛程
+          📅 2026 赛程参考
         </h1>
         <p className="text-gray-400">
           2026年6月11日 - 7月19日 · 美国/加拿大/墨西哥 · 共104场比赛 · 时间为北京时间
@@ -101,7 +101,7 @@ export default function SchedulePage() {
       )}
 
       <p className="text-xs text-gray-500 mt-10 text-center">
-        ⚠️ 赛程以 FIFA 官方公告为准，本页面数据可能滞后于官方调整。
+        ⚠️ 赛程信息仅供参考，最终安排请以赛事主办方公告为准。
       </p>
     </div>
   );

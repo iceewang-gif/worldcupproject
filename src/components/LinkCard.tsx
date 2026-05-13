@@ -12,15 +12,15 @@ export type Platform = {
 
 export default function LinkCard({ platform }: { platform: Platform }) {
   const isFree = platform.tags.includes("免费");
-  const isOfficial = platform.tags.includes("官方转播");
+  const isRightsHolder = platform.tags.includes("持权转播");
   return (
     <div className="glass-card p-5 flex flex-col gap-3 hover:border-yellow-400/40 transition-colors">
       <div className="flex items-start justify-between gap-2">
         <h3 className="text-lg font-semibold text-yellow-200">{platform.name}</h3>
         <div className="flex gap-1 flex-shrink-0">
-          {isOfficial && (
+          {isRightsHolder && (
             <span className="text-xs px-2 py-0.5 rounded bg-blue-500/20 text-blue-300 border border-blue-500/30">
-              官方
+              持权
             </span>
           )}
           {isFree && (

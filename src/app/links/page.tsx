@@ -6,7 +6,7 @@ import LinkCard, { type Platform } from "../../components/LinkCard";
 
 const platforms = linksData.platforms as Platform[];
 
-const filterTags = ["全部", "免费", "官方转播", "中国大陆", "英语", "西班牙语", "中文"];
+const filterTags = ["全部", "免费", "持权转播", "中国大陆", "英语", "西班牙语", "中文"];
 
 export default function LinksPage() {
   const [activeTag, setActiveTag] = useState("全部");
@@ -28,7 +28,7 @@ export default function LinksPage() {
     <div className="max-w-7xl mx-auto px-4 sm:px-6 py-10">
       <header className="mb-8">
         <h1 className="text-3xl sm:text-4xl font-bold text-yellow-200 mb-3">
-          📺 观赛入口聚合
+          📺 观赛平台一览
         </h1>
         <p className="text-gray-400">
           各国家/地区合法转播平台一览，部分平台需对应地区IP访问。
@@ -71,7 +71,7 @@ export default function LinksPage() {
       )}
 
       <p className="text-xs text-gray-500 mt-8 text-center">
-        ⚠️ 本站仅提供官方平台导航。请勿通过非授权渠道观看赛事内容。
+        ⚠️ 本站仅整理公开可查的转播平台信息，请通过合法渠道观看赛事内容。
       </p>
     </div>
   );

@@ -5,10 +5,10 @@ export default function LivePage() {
     <div className="max-w-7xl mx-auto px-4 sm:px-6 py-10">
       <header className="mb-8">
         <h1 className="text-3xl sm:text-4xl font-bold text-yellow-200 mb-3">
-          ⚡ 实时比分中心
+          ⚡ 实时比分（参考）
         </h1>
         <p className="text-gray-400">
-          世界杯赛事实时跟踪 · 进球、红黄牌、比赛时间即时更新
+          足球赛事比分跟踪 · 进球、红黄牌、比赛时间更新（数据来自第三方）
         </p>
       </header>
       <ScoreBoard />

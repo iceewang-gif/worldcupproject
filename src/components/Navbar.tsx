@@ -2,7 +2,7 @@ import Link from "next/link";
 
 const navItems = [
   { href: "/", label: "首页" },
-  { href: "/links", label: "观赛入口" },
+  { href: "/links", label: "观赛平台" },
   { href: "/schedule", label: "赛程表" },
   { href: "/live", label: "实时比分" },
 ];
@@ -13,8 +13,13 @@ export default function Navbar() {
       <nav className="max-w-7xl mx-auto px-4 sm:px-6 py-4 flex items-center justify-between">
         <Link href="/" className="flex items-center gap-2 group">
           <span className="text-2xl">⚽</span>
-          <span className="text-lg sm:text-xl font-bold bg-gradient-to-r from-yellow-400 to-yellow-200 bg-clip-text text-transparent">
-            World Cup 2026
+          <span className="flex flex-col leading-tight">
+            <span className="text-lg sm:text-xl font-bold bg-gradient-to-r from-yellow-400 to-yellow-200 bg-clip-text text-transparent">
+              2026 足球观赛指南
+            </span>
+            <span className="text-[10px] sm:text-xs text-gray-400 font-normal">
+              2026 Football Viewing Guide
+            </span>
           </span>
         </Link>
         <ul className="hidden md:flex items-center gap-1">
